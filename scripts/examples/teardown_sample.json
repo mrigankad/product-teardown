@@ -1,0 +1,50 @@
+{
+  "subject": "Our Product (example)",
+  "collected_on": "2026-12-01",
+  "competitors": [
+    {
+      "name": "Alpha Tool",
+      "sources": [
+        {"url": "https://alpha.example.com/pricing", "date": "2026-11-28", "kind": "pricing"},
+        {"url": "https://alpha.example.com/docs/api", "date": "2026-11-20", "kind": "docs"}
+      ],
+      "positioning_quote": "Plan, track and ship in one place",
+      "positioning_source": "https://alpha.example.com/"
+    },
+    {
+      "name": "Beta Suite",
+      "sources": [
+        {"url": "https://beta.example.com/changelog", "date": "2026-10-15", "kind": "changelog"}
+      ],
+      "positioning_quote": "The operations layer for mid-size teams",
+      "positioning_source": "https://beta.example.com/"
+    },
+    {
+      "name": "Gamma Flow",
+      "sources": [
+        {"url": "https://gamma.example.com/features", "date": "2025-01-10", "kind": "features"}
+      ],
+      "positioning_quote": "Automate the boring parts"
+    }
+  ],
+  "feature_grid": {
+    "features": ["SSO", "Audit log", "On-prem install", "Public API"],
+    "values": {
+      "Alpha Tool": ["yes", "yes", "no", "yes"],
+      "Beta Suite": ["yes", "", "partial", "yes"],
+      "Gamma Flow": ["no", "yes", "no", "yes"],
+      "Our Product": ["yes", "yes", "yes", "yes"]
+    }
+  },
+  "pricing": [
+    {"competitor": "Alpha Tool", "tier": "Team", "price": "$12", "unit": "per seat per month", "source": "https://alpha.example.com/pricing", "date": "2026-11-28"},
+    {"competitor": "Beta Suite", "tier": "Growth", "price": "$40", "unit": "per workspace per month", "source": "https://beta.example.com/pricing", "date": ""}
+  ],
+  "claims": [
+    {"text": "Alpha Tool added SSO in its 3.2 release", "sources": [{"url": "https://alpha.example.com/changelog", "date": "2026-11-02"}]},
+    {"text": "Beta Suite has no public API tier", "sources": []}
+  ],
+  "gaps": [
+    {"text": "No competitor offers an on-prem install with a public API", "evidence": [{"url": "https://gamma.example.com/features", "date": "2025-01-10"}]}
+  ]
+}
